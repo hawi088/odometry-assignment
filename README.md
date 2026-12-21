@@ -14,3 +14,7 @@ Convert: python3 scripts/pcd2bag.py ~/ncd_short ouster_scan-0??.zip
 1. Build failed: CMake 3.24+ required (had 3.22.1). Installed CMake 3.28.3
    in a separate virtual environment and put it first on PATH.
 2. Full rosbags were about 92 GB, so used the raw LiDAR zips and converted them.
+
+## Data preparation result
+- Converted bag: 15301 scans, 1530 s, 18.7 GiB, topic /os1_cloud_node/points
+- Ground truth: 15301 poses, converted with scripts/gt_to_tum.sh
