@@ -1,0 +1,14 @@
+[93mInitialized new /home/hawic/.evo/settings.json[39m
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	2.029585
+      mean	0.651048
+    median	0.575735
+       min	0.028483
+      rmse	0.744415
+       sse	8479.094900
+       std	0.360956
+
+Plot saved to ape_raw.png
+Plot saved to ape_map.png

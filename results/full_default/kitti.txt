@@ -1,0 +1,3 @@
+matched poses: 15301
+KITTI translation error (%): 64.15951538085938
+KITTI rotation error: 0.03692980110645294

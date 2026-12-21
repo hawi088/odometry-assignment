@@ -1,0 +1,3 @@
+LiDAR->base roll, pitch, yaw (deg): [  0.34   0.64 135.02]
+KITTI translation error (%): 0.6364951729774475
+KITTI rotation error: 0.006837870925664902

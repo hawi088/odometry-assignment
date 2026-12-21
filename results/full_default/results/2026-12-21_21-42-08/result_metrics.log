@@ -1,0 +1,7 @@
+─────────────────────────── Results for RosbagDataset Sequence ncd_short ───────────────────────────
++-------------------+-------+-------+
+|            Metric | Value | Units |
++===================+=======+=======+
+| Average Frequency |   2   | Hz    |
+|   Average Runtime |  442  | ms    |
++-------------------+-------+-------+
