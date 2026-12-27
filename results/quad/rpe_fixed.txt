@@ -1,0 +1,12 @@
+RPE w.r.t. translation part (m)
+for delta = 100.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	3.945433
+      mean	0.813643
+    median	0.723866
+       min	0.040792
+      rmse	0.947956
+       sse	1205.049626
+       std	0.486420
+

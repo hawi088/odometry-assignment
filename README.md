@@ -78,7 +78,7 @@ python3 scripts/pcd2bag.py ~/ncd_short ouster_scan-0??.zip
 ### 2a. Run the Python pipeline
 
 ```bash
-kiss_icp_pipeline --config config/config.yaml --topic /os1_cloud_node/points ~/ncd_short
+kiss_icp_pipeline --config results/full_default/results/2026-12-21_21-42-08/config.yml --topic /os1_cloud_node/points ~/ncd_short
 ```
 
 ### 2b. Run the ROS 2 node

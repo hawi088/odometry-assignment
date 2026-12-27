@@ -1,0 +1,7 @@
+───────────────── Results for RosbagDataset Sequence rooster_2020-07-10-09-13-52_0 ─────────────────
++-------------------+-------+-------+
+|            Metric | Value | Units |
++===================+=======+=======+
+| Average Frequency |   5   | Hz    |
+|   Average Runtime |  195  | ms    |
++-------------------+-------+-------+
